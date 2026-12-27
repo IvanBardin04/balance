@@ -1,0 +1,17 @@
+Баланс
+
+Exercise renders (*_m_s.webp)
+Forge Motion by Dante3750
+https://github.com/Dante3750/forge-motion
+https://github.com/Dante3750/forge-motion/tree/media/v3
+Rendered images released under CC0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Additional exercise renders (balance-*.webp) made locally with Blender, using
+the Forge Motion studio, MakeHuman assets, MPFB and Balance exercise poses.
+https://github.com/Dante3750/forge-motion/tree/f0be0a6b26e14e6731b7a5115367b02ec07f2533
+https://github.com/Dante3750/forge-motion/tree/c14afb798f50b8cdf76803aa23efaa89257ad15a
+https://github.com/makehumancommunity/mpfb2/tree/3af0cd5a2ffba072e93a34e5f6f494fdc4813ddf
+Only the rendered images are included in the app.
+Still illustrations and step descriptions from the Pomodoro Coach project.
+Inter font license in Inter-OFL.txt. Icon license in LICENSE.
